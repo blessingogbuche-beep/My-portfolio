@@ -1,32 +1,121 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of BLESSING OGBUCHE — entry-level Python and software development projects.">
+  <title>BLESSING OGBUCHE | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
+  <header class="topbar">
+    <a class="brand" href="#home">BO<span>.</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#learning">Learning</a><a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </header>
 
-    <h1>Welcome to My Portfolio</h1>
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span> OPEN TO ENTRY-LEVEL OPPORTUNITIES</p>
+        <h1>Building practical<br><em>digital solutions.</em></h1>
+        <p class="intro">I'm <strong>BLESSING OGBUCHE</strong>, an aspiring software developer building a foundation in Python and web technologies through hands-on projects.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button secondary" href="Blessing_Ogbuche_Tech_CV.pdf">View CV ↓</a>
+        </div>
+        <div class="quick-facts"><span>Python & Flask</span><i></i><span>Web fundamentals</span><i></i><span>Always learning</span></div>
+      </div>
+      <div class="hero-card">
+        <div class="card-top"><span>DEVELOPER PROFILE</span><span class="dots">•••</span></div>
+        <div class="monogram">BO<span>.</span></div>
+        <p class="card-name">BLESSING OGBUCHE</p>
+        <p class="card-role">Software Development · Python</p>
+        <div class="card-line"></div>
+        <div class="code-line"><b>01</b> curious_mind = True</div>
+        <div class="code-line"><b>02</b> skills = ["Python", "Flask"]</div>
+        <div class="code-line"><b>03</b> learning = "Every day"</div>
+        <div class="status"><span></span> Building. Practising. Improving.</div>
+      </div>
+      <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+    </section>
 
-    <p>Hello! I am a Computer Science graduate passionate about technology and software development.</p>
+    <section class="section about" id="about">
+      <div class="section-label">01 / ABOUT</div>
+      <div class="section-content">
+        <h2>Curiosity into <em>capability.</em></h2>
+        <p class="lead">I enjoy learning how software works and turning ideas into useful, working applications.</p>
+        <p>My GitHub work reflects a developing technical foundation: Python programming practice, Flask web applications, SQLite database operations, and introductory front-end development. I value steady improvement, clear problem-solving, and learning by building.</p>
+        <div class="about-note"><span>✳</span><p><strong>My approach</strong><br>Learn the fundamentals, build something practical, review what can be improved, and keep growing.</p></div>
+      </div>
+    </section>
 
-    <h2>About Me</h2>
-    <p>I am learning Python, Microsoft Excel, and web development.</p>
+    <section class="section skills" id="skills">
+      <div class="section-label">02 / SKILLS</div>
+      <div class="section-content">
+        <h2>Tools I'm <em>working with.</em></h2>
+        <div class="skill-grid">
+          <article><span class="skill-icon">Py</span><h3>Python</h3><p>Programming fundamentals, functions, control flow, data structures and application logic.</p><small>Developing</small></article>
+          <article><span class="skill-icon">Fl</span><h3>Flask</h3><p>Building simple web routes, handling form submissions and rendering templates.</p><small>Project experience</small></article>
+          <article><span class="skill-icon">&lt;/&gt;</span><h3>HTML & CSS</h3><p>Page structure, semantic markup, styling and responsive layout fundamentals.</p><small>Foundational</small></article>
+          <article><span class="skill-icon">JS</span><h3>JavaScript</h3><p>Introductory scripting and basic browser-side interactions.</p><small>Foundational</small></article>
+          <article><span class="skill-icon">DB</span><h3>SQLite</h3><p>Creating tables and working with stored records through Python.</p><small>Project experience</small></article>
+          <article><span class="skill-icon">Git</span><h3>Git & GitHub</h3><p>Version-control practice, repositories and collaborative project workflows.</p><small>Developing</small></article>
+        </div>
+      </div>
+    </section>
 
-    <h2>My Skills</h2>
-    <ul>
-        <li>Python Programming</li>
-        <li>Microsoft Excel (Currently Learning)</li>
-        <li>HTML</li>
-        <li>Artificial Intelligence</li>
-    </ul>
+    <section class="section projects" id="projects">
+      <div class="section-label">03 / SELECTED WORK</div>
+      <div class="section-content">
+        <div class="projects-heading"><div><h2>Projects with a <em>purpose.</em></h2><p class="muted">A selection of practical work from my GitHub repositories.</p></div><span class="project-count">05 REPOSITORIES</span></div>
+        <div class="project-list">
+          <article class="project">
+            <div class="project-number">01</div><div class="project-info"><div class="project-tags"><span>PYTHON</span><span>FLASK</span><span>SQLITE</span></div><h3>Student Management System</h3><p>A student registration web application with age validation, SQLite persistence, a registered-students view and delete functionality.</p><a href="https://github.com/blessingogbuche-beep/student---management---system" target="_blank" rel="noreferrer">View repository ↗</a></div><div class="project-mark">↗</div>
+          </article>
+          <article class="project">
+            <div class="project-number">02</div><div class="project-info"><div class="project-tags"><span>PYTHON</span><span>FLASK</span><span>JINJA</span></div><h3>Calendar Web Application</h3><p>A Flask calendar prototype that displays month layouts and includes navigation routes for moving between months.</p><a href="https://github.com/blessingogbuche-beep/Calendar" target="_blank" rel="noreferrer">View repository ↗</a></div><div class="project-mark">↗</div>
+          </article>
+          <article class="project">
+            <div class="project-number">03</div><div class="project-info"><div class="project-tags"><span>PYTHON</span><span>GIT</span><span>TEAM PROJECT</span></div><h3>CampusFlow Help Desk</h3><p>A collaborative project brief for a command-line campus support-ticket system covering ticket creation, prioritisation, assignment, tracking and reporting. The repository currently contains the project overview rather than the application implementation.</p><a href="https://github.com/blessingogbuche-beep/campusflow_team_B-E" target="_blank" rel="noreferrer">View repository ↗</a></div><div class="project-mark">↗</div>
+          </article>
+          <article class="project">
+            <div class="project-number">04</div><div class="project-info"><div class="project-tags"><span>PYTHON</span><span>PROBLEM SOLVING</span></div><h3>Python Practice</h3><p>Programming exercises exploring functions, loops, conditional logic, list processing and search algorithms.</p><a href="https://github.com/blessingogbuche-beep/python_practice" target="_blank" rel="noreferrer">View repository ↗</a></div><div class="project-mark">↗</div>
+          </article>
+          <article class="project">
+            <div class="project-number">05</div><div class="project-info"><div class="project-tags"><span>EXCEL</span><span>LEARNING IN PROGRESS</span></div><h3>Microsoft Excel Learning Journey</h3><p>An eight-week structured learning roadmap covering formulas, data handling, lookups, charts, PivotTables and dashboard concepts. Practical proficiency is still being developed.</p><a href="https://github.com/blessingogbuche-beep/8-Week-Microsoft-Excel-Learning-Journey" target="_blank" rel="noreferrer">View repository ↗</a></div><div class="project-mark">↗</div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-    <h2>My Projects</h2>
-    <p>My projects and practical learning activities will be displayed here.</p>
+    <section class="section learning" id="learning">
+      <div class="section-label">04 / GROWTH</div>
+      <div class="section-content">
+        <h2>Learning is part of <em>the work.</em></h2>
+        <div class="learning-panel">
+          <div><span class="mini-label">CURRENT FOCUS</span><h3>Python development</h3><p>Strengthening programming fundamentals through exercises and practical application projects.</p></div>
+          <div><span class="mini-label">ALSO DEVELOPING</span><h3>Microsoft Excel</h3><p>Following an eight-week learning plan, progressing from spreadsheet basics towards analysis and dashboard skills.</p></div>
+          <a href="https://github.com/blessingogbuche-beep" target="_blank" rel="noreferrer">Follow my GitHub activity ↗</a>
+        </div>
+      </div>
+    </section>
 
-    <h2>Contact</h2>
-    <p>Thank you for visiting my portfolio.</p>
-
+    <section class="section contact" id="contact">
+      <div class="section-label">05 / CONTACT</div>
+      <div class="section-content">
+        <p class="eyebrow">LET'S CONNECT</p><h2>Open to learning,<br><em>collaboration and opportunity.</em></h2>
+        <p class="muted">Interested in entry-level software development, Python, IT support and technology internship opportunities.</p>
+        <div class="contact-links"><a href="mailto:blessingogbuche@gmail.com">blessingogbuche@gmail.com ↗</a><a href="https://github.com/blessingogbuche-beep" target="_blank" rel="noreferrer">GitHub ↗</a><a href="#" aria-label="Add your LinkedIn profile URL">LinkedIn — add profile URL</a></div>
+      </div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home">BO<span>.</span></a><p>© <span id="year"></span> BLESSING OGBUCHE. Built with curiosity and code.</p><a href="#home">Back to top ↑</a></footer>
+  <script src="assets/script.js"></script>
 </body>
 </html>
